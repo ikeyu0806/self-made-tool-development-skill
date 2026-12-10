@@ -55,6 +55,6 @@ src/lib.rs ほか      処理本体。テストできるよう main から分け
 1. 名前、役割、ブランドを `branding.md` に沿って提案し、決めてもらう。
 2. フォルダは `~/workspace/self-made-<英語の役割>`、bundle id は `dev.ikeyu.<小文字の名前>`。
 3. 似た既存ツールの構成に合わせて作る。README に名前の由来、画面、仕組み、開発コマンドを書く。
-4. Mizuya の `templates/release.yml` を `.github/workflows/release.yml` に写して値を埋める。
+4. Mizuya の `templates/release.yml` を `.github/workflows/release.yml` に写して値を埋める。以後は `main` への push で自動リリースされる。
 5. GitHub リポジトリの作成は、名前と公開範囲を確認してから。
 6. Mizuya の `apps.toml` と README、このスキルの `tools.md` に追加する。
