@@ -1,6 +1,6 @@
 ---
 name: self-made-tools
-description: "Use when developing, fixing, rewording, restyling, releasing or planning the user's self-made macOS tools in ~/workspace/self-made-* (Temae terminal, Chanoma editor, Sumidemae activity monitor, Kaiki work journal, Kakemono seasonal widget, Mizuya installer), one at a time or all together, or when creating a new self-made tool. Triggers include a tool's name, 自作ツール, 自作アプリ, 各ツールまとめて, 全ツールで, 新しいツールを作りたい. Holds the tool list, tech stack, folder layout, branding and UI wording rules, and the change-test-commit-push workflow across the repositories."
+description: "Use when developing, fixing, rewording, restyling, releasing or planning the user's self-made macOS tools in ~/workspace/self-made-* (Temae terminal, Chanoma editor, Sumidemae activity monitor, Kaiki work journal, Chashaku Claude Code usage monitor, Kakemono seasonal widget, Mizuya installer), one at a time or all together, or when creating a new self-made tool. Triggers include a tool's name, 自作ツール, 自作アプリ, 各ツールまとめて, 全ツールで, 新しいツールを作りたい. Holds the tool list, tech stack, folder layout, branding and UI wording rules, and the change-test-commit-push workflow across the repositories."
 ---
 
 # 自作ツールの開発

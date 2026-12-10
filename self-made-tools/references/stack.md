@@ -4,7 +4,7 @@
 
 | 作るもの | 技術 | 例 |
 |---|---|---|
-| ふつうのウィンドウのアプリ | Flutter（macOS）。**迷ったらこれ** | Temae、Chanoma、Sumidemae、Kaiki |
+| ふつうのウィンドウのアプリ | Flutter（macOS）。**迷ったらこれ** | Temae、Chanoma、Sumidemae、Kaiki、Chashaku |
 | メニューバー常駐、ウィジェット | Swift Package + SwiftUI | Kakemono |
 | CLI、インストーラー | Rust（clap + anyhow） | Mizuya |
 

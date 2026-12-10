@@ -8,6 +8,7 @@
 | Chanoma | AI コードレビュー用エディタ | `self-made-editor` | `ikeyu0806/Chanoma` | Flutter |
 | Sumidemae | アクティビティモニタ | `self-made-activity-monitor` | `ikeyu0806/Sumidemae` | Flutter + Swift |
 | Kaiki | 作業日誌 | `self-made-work-journal` | `ikeyu0806/Kaiki` | Flutter |
+| Chashaku | Claude Code の使用量モニタ | `self-made-usage-monitor` | `ikeyu0806/Chashaku` | Flutter |
 | Kakemono | 季節を知らせるメニューバーアプリ | `self-made-seasonal-widget` | `ikeyu0806/Kakemono` | Swift Package |
 | Mizuya | アプリのインストールと更新（CLI） | `self-made-app-installer` | `ikeyu0806/Mizuya` | Rust |
 
@@ -25,5 +26,6 @@
 - **Chanoma**：画面の文字は英語。bundle id とデータの場所は旧名のまま `dev.ikeyu.ma`。
 - **Sumidemae**：数値の取得は `macos/Runner/SystemProbe.swift`。コード中の `Guest` はプロセスのこと。
 - **Kaiki**：日報は `~/Documents/Kaiki/` の Markdown。`## 所感` は読み戻しに使うので変えない。コード中の `Seat` はプロジェクト、`Guest` は AI のこと。
+- **Chashaku**：`~/.claude/projects` のログを読むだけで、Claude のファイルには書かない。ログの形式は非公式なので、知らない形は読み飛ばす。履歴 `~/Library/Application Support/dev.ikeyu.chashaku/history.json` に会話の本文やタイトルを入れない。
 - **Kakemono**：`season.json` を他のアプリに渡す。キーを変えるときは `version` を見直す。
 - **Mizuya**：共通のリリース用ワークフロー `.github/workflows/release-app.yml` は全アプリが `@main` で参照しているので、変更は全アプリに効く。
