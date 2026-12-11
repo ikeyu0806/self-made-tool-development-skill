@@ -6,8 +6,7 @@ Dart のファイルを足す、動かす、分けるときは必ずこれに従
 
 | アプリ | 構成 |
 |---|---|
-| Chanoma | feature-first |
-| Temae | 移行前。移行するまでは小さいアプリの構成のまま足す |
+| Temae、Chanoma | feature-first |
 | Sumidemae、Chashaku、Kaiki | 小さいアプリ |
 
 新しいアプリは小さいアプリの構成で始め、`lib/` が 30 ファイルを超えたら feature-first への移行を提案する。頼まれていない移行はしない。
