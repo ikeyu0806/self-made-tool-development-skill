@@ -17,17 +17,13 @@ macOS の API が要るときは、Flutter のまま `macos/Runner/*.swift` に�
 - 状態管理のパッケージは使わず、`ChangeNotifier` と `ListenableBuilder` で書く。
 - 自分用なので App Sandbox は切る。署名はアドホック。
 
+`lib/` と `test/` の構成は [flutter-structure.md](flutter-structure.md) に従う。それ以外は共通：
+
 ```
-lib/
-  main.dart          起動だけ
-  app.dart           アプリ本体と最上位の画面
-  theme/             palette.dart（配色）、theme.dart（書体とテーマ）
-  widgets/           画面部品（washi.dart は和紙の背景）
-  <機能名>/          機能ごとのロジック（shell/、probe/、journal/ など）。画面には依存させない
 macos/Runner/        ネイティブ側の Swift
 assets/fonts/        同梱フォントとライセンス
 scripts/             make_icon.swift など
-test/                ロジックのテスト
+test/                テスト
 .github/workflows/release.yml
 ```
 
@@ -54,7 +50,7 @@ src/lib.rs ほか      処理本体。テストできるよう main から分け
 
 1. 名前、役割、ブランドを `branding.md` に沿って提案し、決めてもらう。
 2. フォルダは `~/workspace/self-made-<英語の役割>`、bundle id は `dev.ikeyu.<小文字の名前>`。
-3. 似た既存ツールの構成に合わせて作る。README に名前の由来、画面、仕組み、開発コマンドを書く。
+3. 似た既存ツールの構成に合わせて作る。Flutter なら `flutter-structure.md` の要点を書いた `CLAUDE.md` も置く。README に名前の由来、画面、仕組み、開発コマンドを書く。
 4. Mizuya の `templates/release.yml` を `.github/workflows/release.yml` に写して値を埋める。以後は `main` への push で自動リリースされる。
 5. GitHub リポジトリの作成は、名前と公開範囲を確認してから。
 6. Mizuya の `apps.toml` と README、このスキルの `tools.md` に追加する。
