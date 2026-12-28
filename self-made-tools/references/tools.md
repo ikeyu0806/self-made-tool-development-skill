@@ -29,3 +29,4 @@
 - **Chashaku**：`~/.claude/projects` のログを読むだけで、Claude のファイルには書かない。ログの形式は非公式なので、知らない形は読み飛ばす。履歴 `~/Library/Application Support/dev.ikeyu.chashaku/history.json` に会話の本文やタイトルを入れない。
 - **Kakemono**：`season.json` を他のアプリに渡す。キーを変えるときは `version` を見直す。
 - **Mizuya**：共通のリリース用ワークフロー `.github/workflows/release-app.yml` は全アプリが `@main` で参照しているので、変更は全アプリに効く。
+  - 未対応（2026-12-27 に確認）：`mizuya update` は、アプリが開けるファイルの種類を macOS（LaunchServices）に登録し直さない。Chanoma の更新直後、`/Applications` の Chanoma が Finder の「このアプリケーションで開く」に出なかった。その Mac では手動で登録して直した。
